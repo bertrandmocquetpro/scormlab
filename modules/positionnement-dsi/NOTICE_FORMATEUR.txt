@@ -1,0 +1,27 @@
+AUTO-POSITIONNEMENT DSI-DSIN ESR — SCORM 1.2
+Bertrand Mocquet, prototype pédagogique réalisé avec une IAg.
+Source : https://github.com/bertrandmocquetpro/dsi-positionnement
+Conversion à partir de la branche main (arbre 4dfc92900efb87a104aedf9171665d3870613048).
+
+33 situations professionnelles, 4 postures par situation, 5 domaines et 29
+compétences du référentiel. La banque de questions et le calcul des points
+de mobilisation sont repris de la version source. Les pourcentages sont des
+parts de points de mobilisation, non des taux de maîtrise ni une note.
+
+Import Moodle : créer une activité Paquetage SCORM et téléverser le ZIP
+sans le décompresser. Paramétrer le suivi sur le statut de complétion et
+éviter de compter une note de compétence dans le carnet de notes.
+Le paquet contient un SCO unique. Aucune valeur de score n'est transmise.
+Progression : le LMS mémorise les indices des réponses et la position
+dans cmi.suspend_data, ainsi que le statut incomplete/completed.
+Le questionnaire est marqué completed au moment de la présentation des
+résultats. Recommencer à l'intérieur d'une tentative déjà terminée
+ne retire pas la complétion ; une nouvelle tentative se règle dans le LMS.
+Les champs facultatifs nom/contexte ne sont pas transmis via SCORM et ne
+sont pas restaurés. Ils restent locaux pour l'export JSON ou l'impression.
+Les exports CSV et JSON sont téléchargés. Pour le PDF, utiliser
+« Imprimer / PDF » puis sélectionner « Enregistrer au format PDF » dans
+le navigateur. Le radar fonctionne sans CDN. Seul le lien vers le référentiel
+ministériel nécessite une connexion si l'apprenant choisit de l'ouvrir.
+Le paquet fonctionne également en mode autonome (ouvrir index.html).
+Aucune licence supplémentaire n'est attribuée par cette conversion.

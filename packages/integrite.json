@@ -26,5 +26,12 @@
     "package": "tuteur-dscg-ue5-150-questions.zip",
     "bytes": 19432,
     "sha256": "2c4bcf9bd8d991aa5fcc85a960f0137bf27c4013d2171463f6fcf3de3ad0fdd6"
+  },
+  {
+    "id": "positionnement-dsi",
+    "source": "Positionnement_DSI_DSIN_ESR_SCORM12_V1.zip",
+    "package": "positionnement-dsi-dsin-esr-v1.zip",
+    "bytes": 22230,
+    "sha256": "bd59fa304517bdc88b107ad4b3c716de0fc50068eecc7251e41ffd332f67eb18"
   }
 ]

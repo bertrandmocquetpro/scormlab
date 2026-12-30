@@ -1,12 +1,13 @@
 "use strict";
-// Une émulation minimale et volatile : elle facilite le lancement de ces quatre
+// Une émulation minimale et volatile : elle facilite le lancement de ces cinq
 // SCO, mais ne constitue pas un LMS ni une implémentation SCORM certifiée.
 (() => {
   const catalogue=Object.freeze({
     "cartes-vpnum":{title:"Dans la peau d’un VP-Num", zip:"cartes-vpnum-scorm-08.zip"},
     "diagnostic-dsi":{title:"Quel manager êtes-vous au sein de votre DSI ?",zip:"diagnostic-mintzberg-dsi-v5.zip"},
     "horizon-2027":{title:"Horizon 2027 — Cellule métier comptable",zip:"horizon-2027-scorm-v6.zip"},
-    "tuteur-dscg":{title:"Tuteur DSCG UE 5",zip:"tuteur-dscg-ue5-150-questions.zip"}
+    "tuteur-dscg":{title:"Tuteur DSCG UE 5",zip:"tuteur-dscg-ue5-150-questions.zip"},
+    "positionnement-dsi":{title:"Auto-positionnement DSI-DSIN ESR",zip:"positionnement-dsi-dsin-esr-v1.zip"}
   });
   const errors={"0":"Aucune erreur","101":"Erreur générale","201":"Argument invalide","301":"Non initialisé"};
   const store=new Map([

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="DSI_DSIN_ESR_POSITIONNEMENT_V1" version="1.0"
+ xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+ xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2">
+ <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
+ <organizations default="ORG">
+   <organization identifier="ORG" structure="hierarchical">
+     <title>Auto-positionnement DSI-DSIN ESR</title>
+     <item identifier="ITEM" identifierref="SCO">
+       <title>Test d’auto-positionnement DSI-DSIN ESR</title>
+     </item>
+   </organization>
+ </organizations>
+ <resources>
+   <resource identifier="SCO" type="webcontent" adlcp:scormtype="sco" href="index.html">
+     <file href="index.html"/>
+     <file href="css/style.css"/>
+     <file href="js/questions.js"/>
+     <file href="js/scorm12.js"/>
+     <file href="js/app.js"/>
+     <file href="NOTICE_FORMATEUR.txt"/>
+   </resource>
+ </resources>
+</manifest>
