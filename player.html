@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SCORMLab — Démonstration</title><link rel="stylesheet" href="style.css"><script defer src="player.js"></script>
+</head>
+<body class="player-body">
+<header class="player-header">
+  <a class="back-link" href="./">← Catalogue</a>
+  <div class="player-title"><h1 id="module-title">Démonstration SCORM 1.2</h1><p id="module-status">Émulation de l'API SCORM · sans LMS</p></div>
+  <button class="button secondary" id="restart" type="button" disabled>Recommencer</button>
+  <a class="button secondary" id="download" href="./" hidden download>Télécharger ZIP</a>
+</header>
+<div class="demo-info">Mode démonstration : aucun score ni aucune identité ne sont envoyés à SCORMLab. Certains modules peuvent enregistrer des données dans votre navigateur. Pour les simulations, utilisez des noms fictifs.</div>
+<p class="player-error" id="error" hidden>Module introuvable. <a href="./">Revenir au catalogue</a>.</p>
+<iframe class="player-frame" id="frame" title="Module pédagogique" referrerpolicy="no-referrer" hidden></iframe>
+<noscript><p class="player-error">JavaScript est nécessaire pour lancer les modules interactifs.</p></noscript>
+</body>
+</html>

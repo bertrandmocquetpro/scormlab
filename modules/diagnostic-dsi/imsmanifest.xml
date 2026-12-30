@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="DSI_MINTZBERG_DIAGNOSTIC_V3" version="1.0"
+ xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+ xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2">
+ <metadata>
+   <schema>ADL SCORM</schema>
+   <schemaversion>1.2</schemaversion>
+ </metadata>
+ <organizations default="ORG_MINTZBERG">
+   <organization identifier="ORG_MINTZBERG" structure="hierarchical">
+     <title>Votre profil managérial – Cadres intermédiaires des DSI universitaires</title>
+     <item identifier="ITEM_DIAGNOSTIC" identifierref="RES_DIAGNOSTIC">
+       <title>Quel manager êtes-vous au sein de votre DSI ?</title>
+     </item>
+   </organization>
+ </organizations>
+ <resources>
+   <resource identifier="RES_DIAGNOSTIC" type="webcontent" adlcp:scormtype="sco" href="index.html">
+     <file href="index.html"/>
+     <file href="style.css"/>
+     <file href="bank.js"/>
+     <file href="app.js"/>
+     <file href="profiles.js"/>
+     <file href="NOTICE_FORMATEUR.txt"/>
+   </resource>
+ </resources>
+</manifest>

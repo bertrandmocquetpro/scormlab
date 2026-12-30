@@ -1,0 +1,103 @@
+NOTICE FORMATEUR – VERSION 1.0 – DÉCEMBRE 2026
+Diagnostic des préférences managériales des cadres intermédiaires de DSI universitaires.
+-----------------------------------------------------------------------
+
+1. Finalité
+Activité d’auto-positionnement préalable à une formation au management.
+40 situations professionnelles (15–20 minutes indicatives), 4 priorités d’action
+plausibles dans chaque situation ; une seule sélection, modifiable jusqu'à
+validation finale. Le rôle associé n’est pas révélé avant la restitution.
+
+2. Installation dans Moodle
+- Ajouter une activité « Paquetage SCORM » dans le cours.
+- Déposer le fichier ZIP tel quel (ne pas décompresser ni recréer l’archive).
+- Choisir une ouverture dans la fenêtre actuelle ou une nouvelle fenêtre, selon
+  la configuration locale. Autoriser JavaScript.
+- Si l’objectif est l’achèvement, utiliser le statut « Terminé » comme condition
+  d’achèvement, plutôt qu'une condition de score ou de réussite.
+- Pour cette autoévaluation, limiter de préférence à une tentative et éviter
+  de forcer une nouvelle tentative à chaque lancement. Le module ne transmet
+  aucun cmi.core.score.raw ni cmi.interactions, et n'établit aucune réussite
+  ou insuffisance. La méthode de notation et la visibilité du carnet de notes
+  doivent être adaptées à la configuration de l'instance Moodle. Le cas échéant,
+  choisir la méthode liée aux SCO achevés plutôt qu'aux scores de performance ;
+  une valeur affichée par Moodle ne traduit pas un niveau de compétence.
+- Tester la reprise de progression avec un compte apprenant dans une activité
+  dédiée, avant la diffusion. Tester la configuration d’achèvement de votre LMS.
+
+3. Cotation et interprétation
+Les 40 situations présentent 160 options, avec des rôles différents dans une même
+situation. Chaque rôle apparaît 16 fois (4 fois en chacune des positions A, B,
+C, D). Une sélection donne 1 point brut au rôle associé. Score = nombre de
+sélections / 4, sur 4, par pas de 0,25. Pour les trois familles (3, 3 et 4 rôles),
+les maxima théoriques sont 12, 12 et 16. La moyenne par rôle est indiquée pour
+faciliter la comparaison de familles. Somme des scores = 10 sur 40 pour tous
+les participants ; ce n’est absolument pas une note globale. La contrainte
+ipsative interdit d’interpréter un score bas comme une faiblesse absolue et
+limite les comparaisons entre participants. Les radars ont 3, 3 et 4 axes
+(respect du référentiel des dix rôles).
+
+Les clés de la matrice dans bank.js sont :
+S : cadre symbole ; L : leader ; A : agent de liaison ;
+O : observateur actif ; D : diffuseur d'informations ; P : porte-parole ;
+E : entrepreneur ; R : régulateur ; T : répartiteur de ressources ;
+N : négociateur. Les objets questions contiennent l’identifiant, le titre,
+le contexte et les quatre propositions ordonnées avec leur rôle associé.
+Éviter de diffuser ce fichier de cotation en amont.
+
+4. Exploitation pédagogique
+- Avant la formation : faire répondre individuellement, sans enseigner les
+  rôles au préalable.
+- En présentiel : laisser chaque participant décider de partager ou non sa fiche.
+- Faire identifier une situation réelle, le rôle spontanément mobilisé et un
+  rôle complémentaire. Comparer les contextes, non les personnes.
+- Éviter les classements, normes de réussite et usages en recrutement/RH.
+- Faire relire les scénarios par plusieurs cadres intermédiaires de DSI,
+  expérimenter auprès d'un groupe pilote et recueillir les retours sur le
+  réalisme, les ambiguïtés, la longueur et la pertinence des options.
+  L'équilibrage des occurrences et positions ne garantit ni la validité
+  psychométrique ni l'équivalence de désirabilité des réponses.
+
+5. Données et fonctionnement technique
+SCORM 1.2 : cmi.suspend_data (réponses encodées, index, début, achèvement),
+cmi.core.lesson_location, cmi.core.lesson_status (incomplete/completed),
+cmi.core.exit (suspend), cmi.core.session_time. Aucune note brute ni interaction
+détaillée transmise. Les réponses sont cependant présentes dans suspend_data
+(et accessibles selon les droits et la configuration du LMS) : le résultat
+n'est donc pas techniquement confidentiel vis-à-vis des personnes habilitées.
+Aucune collecte externe ni connexion à des services tiers.
+Le mode aperçu hors Moodle conserve la progression via le stockage local du
+navigateur, si disponible. Il n'enregistre aucun achèvement dans Moodle.
+La restitution peut être imprimée ou enregistrée en PDF via le navigateur.
+Le SCORM permet de reprendre les réponses dans la même tentative, même après
+fermeture, si le LMS conserve correctement les données de suspension.
+Une réponse validée ne peut plus être modifiée au sein de cette tentative.
+Pour une nouvelle tentative, procéder en accord avec le formateur depuis Moodle.
+
+6. Références
+Mintzberg, H. (1973). The nature of managerial work. Harper & Row.
+Mintzberg, H. (1975). The manager's job: Folklore and fact.
+Harvard Business Review, 53(4), 49–61.
+Mintzberg, H. (2009). Managing. Berrett-Koehler Publishers.
+
+Ce dispositif constitue une transposition pédagogique originale du modèle
+des rôles managériaux, et non un instrument psychométrique validé par Mintzberg.
+
+EVOLUTION V2 - CLASSIFICATION DES HUIT CONFIGURATIONS
+La restitution propose un rapprochement avec huit configurations : relationnel (S,A), politique (P,N), entrepreneur (E,N), organisateur (T), operationnel (R), equipe (L), expert (O,P), prise de fonction (A,O).
+Proximite = similarite cosinus entre dix scores et vecteur caracteristique binaire. Les ex aequo exacts au premier rang restent co-principaux. Un profil secondaire apparait si sa similarite atteint 48 % et 85 % de celle du premier; les ex aequo secondaires sont conserves. Seuils conventionnels non valides scientifiquement. Le diffuseur reste evalue dans les radars mais ne distingue aucun des huit profils.
+Il ne s'agit ni d'un test psychometrique ni d'une mesure de competence ou de personnalite.
+
+V3 : Bouton « Découvrir les 8 profils » à droite du titre de restitution. Panneau déroulant contenant les huit descriptions et leurs rôles caractéristiques. Aucun changement dans les calculs.
+
+
+VERSION 4 — RÉFÉRENCES ET INTÉGRITÉ INTELLECTUELLE
+--------------------------------------------------
+Le pied de page porte la mention :
+« Prototype créé par Bertrand Mocquet - Ambre ».
+Deux rubriques repliables sont visibles sur toutes les pages :
+- Références scientifiques et fondements du dispositif ;
+- Intégrité intellectuelle et usage de l'intelligence artificielle
+  générative (IAg).
+La déclaration décrit l'assistance IAg, les limites de validation et
+la responsabilité humaine. Aucune modification du moteur de cotation.

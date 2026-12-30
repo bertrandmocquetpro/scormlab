@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cartes-vpnum",
+    "source": "Cartes_a_penser_VPNum_SCORM_08(1).zip",
+    "package": "cartes-vpnum-scorm-08.zip",
+    "bytes": 13504,
+    "sha256": "d5f34c1598d55a6429aac5cb5006b361e912249fa161b8dd6fe4c3daf777ca8b"
+  },
+  {
+    "id": "diagnostic-dsi",
+    "source": "Diagnostic_Mintzberg_DSI_SCORM12_V5_Paysage(1).zip",
+    "package": "diagnostic-mintzberg-dsi-v5.zip",
+    "bytes": 30964,
+    "sha256": "c0b76582a7c2e88b13ac8b82dd362471935a15be9ee3d9ac042addb3e0d97c1f"
+  },
+  {
+    "id": "horizon-2027",
+    "source": "Horizon_2027_SCORM12_V6(1).zip",
+    "package": "horizon-2027-scorm-v6.zip",
+    "bytes": 14748,
+    "sha256": "3b2525df465b3e182c463ec8b9d63b56f2aad2a19d7f876794b49057ea049614"
+  },
+  {
+    "id": "tuteur-dscg",
+    "source": "SCORM_DSCG_UE5_Tuteur_150_questions (2).zip",
+    "package": "tuteur-dscg-ue5-150-questions.zip",
+    "bytes": 19432,
+    "sha256": "2c4bcf9bd8d991aa5fcc85a960f0137bf27c4013d2171463f6fcf3de3ad0fdd6"
+  }
+]
